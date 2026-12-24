@@ -1,0 +1,1 @@
+{"name":"loki-telegram-bridge","private":true,"type":"module","scripts":{"test":"node --test test/*.test.mjs","build:sites":"node scripts/build-sites.mjs"}}

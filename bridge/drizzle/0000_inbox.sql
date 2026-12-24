@@ -1,0 +1,1 @@
+CREATE TABLE inbox (chat_id TEXT NOT NULL, message_id TEXT NOT NULL, event_type TEXT NOT NULL CHECK(event_type IN ('test','business')), name TEXT NOT NULL DEFAULT '', body TEXT NOT NULL, sent_at INTEGER NOT NULL, PRIMARY KEY(chat_id,message_id,event_type));

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+ <radialGradient id="bg" cx="50%" cy="39%" r="74%"><stop stop-color="#164d40"/><stop offset=".65" stop-color="#092b28"/><stop offset="1" stop-color="#071816"/></radialGradient>
+ <linearGradient id="metal" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#45766d"/><stop offset=".4" stop-color="#183c37"/><stop offset="1" stop-color="#0b2424"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fff0b0"/><stop offset=".45" stop-color="#d7a640"/><stop offset="1" stop-color="#8a5b1d"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="0.7" y2="1"><stop stop-color="#122c2e"/><stop offset="1" stop-color="#071515"/></linearGradient>
+ <linearGradient id="eye" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c5ffcf"/><stop offset="1" stop-color="#46e7a5"/></linearGradient>
+ <radialGradient id="orb"><stop stop-color="#45cfa2" stop-opacity=".18"/><stop offset="1" stop-color="#45cfa2" stop-opacity="0"/></radialGradient>
+</defs>
+<path fill="url(#bg)" d="M0 0h1024v1024H0z"/>
+<circle cx="512" cy="512" r="422" fill="url(#orb)"/>
+<circle cx="512" cy="512" r="416" fill="none" stroke="#77ccac" stroke-width="2" opacity=".14"/>
+<circle cx="512" cy="512" r="382" fill="none" stroke="#77ccac" stroke-width="1" opacity=".12" stroke-dasharray="2 13"/>
+<path d="M134 512h34m688 0h34M512 134v34m0 688v34" stroke="#9ce4bc" stroke-width="3" opacity=".28" stroke-linecap="round"/>
+<g transform="translate(35.84 35.84) scale(.93)">
+<!-- shoulders and vest -->
+<path d="M278 832c18-93 72-145 159-165h150c87 20 141 72 159 165l-61 67H339z" fill="#071e1c" stroke="#28594c" stroke-width="6"/>
+<path d="M373 698l139 124 139-124-51-27-88 85-88-85z" fill="url(#gold)" opacity=".8"/>
+<path d="M432 834h160" stroke="#437b64" stroke-width="6" stroke-linecap="round" opacity=".6"/>
+<!-- horns -->
+<path d="M380 363c-101-51-180-140-187-263 63 21 128 83 165 159 20 40 46 64 74 87z" fill="#09231d" stroke="#68481e" stroke-width="10" stroke-linejoin="round"/>
+<path d="M380 353c-94-48-161-129-175-238 59 33 104 83 140 151 20 40 46 67 72 83z" fill="url(#gold)"/>
+<path d="M206 117c28 101 93 178 181 226" fill="none" stroke="#fff4c4" stroke-width="9" stroke-linecap="round" opacity=".58"/>
+<path d="M644 363c101-51 180-140 187-263-63 21-128 83-165 159-20 40-46 64-74 87z" fill="#09231d" stroke="#68481e" stroke-width="10" stroke-linejoin="round"/>
+<path d="M644 353c94-48 161-129 175-238-59 33-104 83-140 151-20 40-46 67-72 83z" fill="url(#gold)"/>
+<path d="M818 117c-28 101-93 178-181 226" fill="none" stroke="#fff4c4" stroke-width="9" stroke-linecap="round" opacity=".58"/>
+<!-- ears -->
+<rect x="228" y="431" width="96" height="185" rx="43" fill="url(#metal)" stroke="#527c69" stroke-width="5"/>
+<rect x="700" y="431" width="96" height="185" rx="43" fill="url(#metal)" stroke="#527c69" stroke-width="5"/>
+<path d="M262 479v89m500-89v89" stroke="#7ee8af" stroke-width="8" stroke-linecap="round" opacity=".8"/>
+<!-- head -->
+<rect x="280" y="305" width="464" height="411" rx="156" fill="url(#metal)" stroke="#729b81" stroke-width="5"/>
+<path d="M322 412c10-64 61-94 133-94h114c71 0 123 31 133 94" fill="none" stroke="#a9d8bd" stroke-width="6" opacity=".45"/>
+<!-- crown ridge -->
+<path d="M337 376l33-56 101 20 41-56 41 56 101-20 33 56-175 40z" fill="url(#gold)" stroke="#9c7025" stroke-width="4" stroke-linejoin="round"/>
+<path d="M512 302l34 45-34 51-34-51z" fill="#1b5b46" stroke="#f8d780" stroke-width="5"/>
+<path d="M512 319l17 29-17 28-17-28z" fill="#80f1b3"/>
+<!-- visor -->
+<rect x="322" y="415" width="380" height="244" rx="104" fill="url(#glass)" stroke="#588f76" stroke-width="4"/>
+<path d="M351 503c7-46 36-73 83-76h156c39 0 69 21 82 48" stroke="#8ac4a2" stroke-width="4" fill="none" opacity=".2" stroke-linecap="round"/>
+<!-- expressive eyes -->
+<path d="M382 497q38-27 79-2" stroke="#73f5b5" stroke-width="22" stroke-linecap="round" fill="none" opacity=".12"/>
+<path d="M382 497q38-27 79-2" stroke="url(#eye)" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M561 496q41-29 81 0" stroke="#73f5b5" stroke-width="22" stroke-linecap="round" fill="none" opacity=".12"/>
+<path d="M561 496q41-29 81 0" stroke="url(#eye)" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M399 535q19-15 40 0m145 0q20-15 40 0" stroke="#44b58c" stroke-width="5" stroke-linecap="round" fill="none" opacity=".4"/>
+<path d="M477 578q41 31 81-3" stroke="#7de4ad" stroke-width="9" stroke-linecap="round" fill="none"/>
+<circle cx="365" cy="567" r="5" fill="#e1b45a" opacity=".9"/>
+<circle cx="659" cy="567" r="5" fill="#e1b45a" opacity=".9"/>
+<!-- chin -->
+<path d="M486 688h52" stroke="#82ae8c" stroke-width="4" stroke-linecap="round" opacity=".85"/>
+</g>
+</svg>

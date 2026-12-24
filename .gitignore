@@ -1,0 +1,13 @@
+node_modules/
+.tgcloud/
+.wrangler/
+.openai/
+dist/
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+*.sqlite*
+wrangler.toml
+*.zip
+.DS_Store
